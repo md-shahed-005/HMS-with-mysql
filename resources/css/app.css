@@ -1,0 +1,48 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    /*
+     * Default brand palette (indigo). Signed-in pages override these with the
+     * current client's primary color, see App\Support\BrandPalette.
+     */
+    :root {
+        --brand-50: 246 246 254;
+        --brand-100: 237 237 252;
+        --brand-200: 211 209 249;
+        --brand-300: 185 181 245;
+        --brand-400: 141 135 238;
+        --brand-500: 105 98 233;
+        --brand-600: 79 70 229;
+        --brand-700: 67 60 195;
+        --brand-800: 55 49 160;
+        --brand-900: 43 39 126;
+        --brand-950: 32 28 92;
+    }
+
+    html {
+        scroll-behavior: smooth;
+    }
+
+    /* Hide Alpine elements (e.g. the mobile sidebar) until Alpine has started */
+    [x-cloak] {
+        display: none !important;
+    }
+}
+
+/* Custom subtle scrollbar */
+::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+::-webkit-scrollbar-track {
+    background: transparent;
+}
+::-webkit-scrollbar-thumb {
+    background: rgba(148, 163, 184, 0.4);
+    border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: rgba(100, 116, 139, 0.6);
+}
